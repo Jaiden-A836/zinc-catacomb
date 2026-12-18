@@ -1,0 +1,92 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Zinc Catacomb",
+    "slug": "zinc-catacomb",
+    "genre": "maze",
+    "seed": 877875774,
+    "os_target": "all",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "wanderers",
+        "name": "Wanderers",
+        "desc": "Ghosts that roam and sometimes chase"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "step_by_step",
+        "name": "Step by Step",
+        "desc": "One cell for each key press"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "sudden_death",
+        "name": "Sudden Death",
+        "desc": "One life, bonus fruit and no second chances",
+        "extra": {
+          "controls": "Arrow keys or W A S D to steer. Your hero keeps moving until it hits a wall.",
+          "intro": "You get one life. Eat the dots and grab the fruit while it lasts."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "ascii",
+        "name": "ASCII Art",
+        "desc": "Everything drawn with text characters",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "frame": "double",
+          "radius": "0px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "ocean_pulse",
+        "name": "Ocean Pulse",
+        "desc": "Sky blue on deep navy, calm sine-wave sound",
+        "extra": {
+          "accent": "#38BDF8",
+          "bg": "#06182B",
+          "danger": "#FB7185",
+          "root": "146.83",
+          "scale": "0, 2, 4, 7, 9",
+          "tempo": "96",
+          "text": "#DFF3FF",
+          "wave": "Sine"
+        }
+      }
+    },
+    "params": {
+      "hazards": 3,
+      "height": 14,
+      "hue_shift": -19,
+      "targets": 3,
+      "tick_ms": 118,
+      "tone_shift": -4,
+      "turn_limit": 1088,
+      "width": 23
+    },
+    "description": "Zinc Catacomb is a maze chase with Step by Step movement, Wanderers as hazards and Sudden Death rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies."
+  },
+  "fingerprint": "fa594c994c337366c966133444120b9eaf1388aff4fcfb31ea6e0626b8aac599",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "zinc_catacomb/__init__.py",
+    "zinc_catacomb/__main__.py",
+    "zinc_catacomb/base.py",
+    "zinc_catacomb/game.py",
+    "zinc_catacomb/audio.py",
+    "zinc_catacomb/ui.py",
+    "tests/test_game.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
